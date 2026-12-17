@@ -2,8 +2,1688 @@
   "schema": 1,
   "version": "independent_lab_v1",
   "kind": "HOURLY_RESEARCH_RADAR_NO_ORDERS",
-  "updated_utc": "2026-12-17T18:26:21.975221Z",
+  "updated_utc": "2026-12-17T22:48:54.867280Z",
   "observations": [
+    {
+      "id": "BTCUSDT:6h:PIVOT_BREAK:LONG:2:2:1797508800000",
+      "symbol": "BTCUSDT",
+      "timeframe": "6h",
+      "observed_utc": "2026-12-17T22:48:27.820767Z",
+      "status": "EXPERIMENTAL_OBSERVATION_ONLY",
+      "can_trade": false,
+      "order_placed": false,
+      "family": "PIVOT_BREAK",
+      "side": "LONG",
+      "left": 2,
+      "right": 2,
+      "signal_closed_utc": "2026-12-17T17:59:59.999000+00:00",
+      "signal_open_ms": 1797508800000,
+      "indicative_entry": 46287.8,
+      "stop": 42507.0,
+      "target": 48168.0,
+      "rh": {
+        "value": 46185.45,
+        "pivot_i": 391,
+        "confirmed_i": 393
+      },
+      "rl": {
+        "value": 42507.0,
+        "pivot_i": 396,
+        "confirmed_i": 398
+      },
+      "reasons": {
+        "entry": "Closed above a confirmed swing high. Planned entry: first price of NEXT candle; signal close is not a fill.",
+        "stop": "Stop at confirmed opposing swing low.",
+        "target": "Closest known external swing high above price."
+      },
+      "research_hypothesis": true,
+      "source_class": "INDEPENDENT_EXPERIMENT_NOT_EFLOUD_INSTRUCTOR_RULE",
+      "redk_indicator_version": "redk_indicator_amplifier_mpl20_v1_adapter",
+      "redk_ablation_filters": {
+        "none": true,
+        "rsi_bias": true,
+        "stoch_flip_recent": true,
+        "cci_impulse": true,
+        "macd_expansion": true,
+        "rsi_macd_agree": true
+      },
+      "redk_gate_source": "USER_UPLOADED_RED_K_AMPLIFIER_RESEARCH_NOT_TEACHER_RULE",
+      "historical_gate": "NO_EVIDENCE",
+      "historical_oos": {
+        "n": 28,
+        "mean_r": -0.15028,
+        "win_rate": 0.5714,
+        "max_drawdown_r": 4.8219,
+        "lower_95_r": -0.33931
+      },
+      "stress_oos": {
+        "n": 28,
+        "mean_r": -0.28964,
+        "win_rate": 0.2143,
+        "max_drawdown_r": 8.1935,
+        "lower_95_r": -0.48004
+      },
+      "research_policy": "NEVER_AN_ORDER_RECOMMENDATION",
+      "redk_historical_ablation": {
+        "version": "redk_ablation_v1",
+        "arms": [
+          {
+            "arm": "none",
+            "n": 28,
+            "holdout_mean_r_10bps": -0.15028,
+            "holdout_lower95_10bps": -0.33931,
+            "holdout_mean_r_30bps": -0.28964,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "rsi_bias",
+            "n": 22,
+            "holdout_mean_r_10bps": -0.26269,
+            "holdout_lower95_10bps": -0.47543,
+            "holdout_mean_r_30bps": -0.40497,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "stoch_flip_recent",
+            "n": 13,
+            "holdout_mean_r_10bps": -0.15049,
+            "holdout_lower95_10bps": -0.44059,
+            "holdout_mean_r_30bps": -0.26043,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "cci_impulse",
+            "n": 26,
+            "holdout_mean_r_10bps": -0.18556,
+            "holdout_lower95_10bps": -0.38178,
+            "holdout_mean_r_30bps": -0.32952,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "macd_expansion",
+            "n": 25,
+            "holdout_mean_r_10bps": -0.08761,
+            "holdout_lower95_10bps": -0.26832,
+            "holdout_mean_r_30bps": -0.22482,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "rsi_macd_agree",
+            "n": 19,
+            "holdout_mean_r_10bps": -0.19798,
+            "holdout_lower95_10bps": -0.40578,
+            "holdout_mean_r_30bps": -0.3379,
+            "validation_gate": false,
+            "promote_to_real": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "BTCUSDT:6h:SWING_SWEEP:LONG:4:4:1797508800000",
+      "symbol": "BTCUSDT",
+      "timeframe": "6h",
+      "observed_utc": "2026-12-17T22:48:27.820767Z",
+      "status": "EXPERIMENTAL_OBSERVATION_ONLY",
+      "can_trade": false,
+      "order_placed": false,
+      "family": "SWING_SWEEP",
+      "side": "LONG",
+      "left": 4,
+      "right": 4,
+      "signal_closed_utc": "2026-12-17T17:59:59.999000+00:00",
+      "signal_open_ms": 1797508800000,
+      "indicative_entry": 46287.8,
+      "stop": 45064.89,
+      "target": 48745.12,
+      "rh": {
+        "value": 48745.12,
+        "pivot_i": 381,
+        "confirmed_i": 385
+      },
+      "rl": {
+        "value": 45649.23,
+        "pivot_i": 375,
+        "confirmed_i": 379
+      },
+      "reasons": {
+        "entry": "Wick swept confirmed swing low, closed back above it. Planned entry: first price of NEXT candle; signal close is not a fill.",
+        "stop": "Stop at signal wick low; breaks reclaim idea.",
+        "target": "Previously confirmed opposite swing high."
+      },
+      "research_hypothesis": true,
+      "source_class": "INDEPENDENT_EXPERIMENT_NOT_EFLOUD_INSTRUCTOR_RULE",
+      "redk_indicator_version": "redk_indicator_amplifier_mpl20_v1_adapter",
+      "redk_ablation_filters": {
+        "none": true,
+        "rsi_bias": true,
+        "stoch_flip_recent": true,
+        "cci_impulse": true,
+        "macd_expansion": true,
+        "rsi_macd_agree": true
+      },
+      "redk_gate_source": "USER_UPLOADED_RED_K_AMPLIFIER_RESEARCH_NOT_TEACHER_RULE",
+      "historical_gate": "NO_EVIDENCE",
+      "historical_oos": {
+        "n": 32,
+        "mean_r": -0.85321,
+        "win_rate": 0.125,
+        "max_drawdown_r": 27.4649,
+        "lower_95_r": -1.30603
+      },
+      "stress_oos": {
+        "n": 32,
+        "mean_r": -1.4111,
+        "win_rate": 0.125,
+        "max_drawdown_r": 45.1552,
+        "lower_95_r": -1.91978
+      },
+      "research_policy": "NEVER_AN_ORDER_RECOMMENDATION",
+      "redk_historical_ablation": {
+        "version": "redk_ablation_v1",
+        "arms": [
+          {
+            "arm": "none",
+            "n": 32,
+            "holdout_mean_r_10bps": -0.85321,
+            "holdout_lower95_10bps": -1.30603,
+            "holdout_mean_r_30bps": -1.4111,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "rsi_bias",
+            "n": 3,
+            "holdout_mean_r_10bps": -0.29707,
+            "holdout_lower95_10bps": -2.08276,
+            "holdout_mean_r_30bps": -0.6982,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "stoch_flip_recent",
+            "n": 3,
+            "holdout_mean_r_10bps": -0.70384,
+            "holdout_lower95_10bps": -1.87318,
+            "holdout_mean_r_30bps": -1.15263,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "cci_impulse",
+            "n": 2,
+            "holdout_mean_r_10bps": -0.30155,
+            "holdout_lower95_10bps": -1.84086,
+            "holdout_mean_r_30bps": -0.46632,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "macd_expansion",
+            "n": 5,
+            "holdout_mean_r_10bps": -0.77934,
+            "holdout_lower95_10bps": -1.39861,
+            "holdout_mean_r_30bps": -0.96268,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "rsi_macd_agree",
+            "n": 0,
+            "holdout_mean_r_10bps": null,
+            "holdout_lower95_10bps": null,
+            "holdout_mean_r_30bps": null,
+            "validation_gate": false,
+            "promote_to_real": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "ETHUSDT:6h:SWING_SWEEP:SHORT:4:4:1797508800000",
+      "symbol": "ETHUSDT",
+      "timeframe": "6h",
+      "observed_utc": "2026-12-17T22:48:27.820767Z",
+      "status": "EXPERIMENTAL_OBSERVATION_ONLY",
+      "can_trade": false,
+      "order_placed": false,
+      "family": "SWING_SWEEP",
+      "side": "SHORT",
+      "left": 4,
+      "right": 4,
+      "signal_closed_utc": "2026-12-17T17:59:59.999000+00:00",
+      "signal_open_ms": 1797508800000,
+      "indicative_entry": 1492.61,
+      "stop": 1508.54,
+      "target": 1351.2,
+      "rh": {
+        "value": 1497.8,
+        "pivot_i": 381,
+        "confirmed_i": 385
+      },
+      "rl": {
+        "value": 1351.2,
+        "pivot_i": 390,
+        "confirmed_i": 394
+      },
+      "reasons": {
+        "entry": "Wick swept confirmed swing high, closed back below it. Planned entry: first price of NEXT candle; signal close is not a fill.",
+        "stop": "Stop at signal wick high; breaks reclaim idea.",
+        "target": "Previously confirmed opposite swing low."
+      },
+      "research_hypothesis": true,
+      "source_class": "INDEPENDENT_EXPERIMENT_NOT_EFLOUD_INSTRUCTOR_RULE",
+      "redk_indicator_version": "redk_indicator_amplifier_mpl20_v1_adapter",
+      "redk_ablation_filters": {
+        "none": true,
+        "rsi_bias": false,
+        "stoch_flip_recent": false,
+        "cci_impulse": false,
+        "macd_expansion": false,
+        "rsi_macd_agree": false
+      },
+      "redk_gate_source": "USER_UPLOADED_RED_K_AMPLIFIER_RESEARCH_NOT_TEACHER_RULE",
+      "historical_gate": "NO_EVIDENCE",
+      "historical_oos": {
+        "n": 16,
+        "mean_r": 0.07441,
+        "win_rate": 0.4375,
+        "max_drawdown_r": 6.452,
+        "lower_95_r": -0.7299
+      },
+      "stress_oos": {
+        "n": 16,
+        "mean_r": -0.28734,
+        "win_rate": 0.4375,
+        "max_drawdown_r": 11.5413,
+        "lower_95_r": -1.17201
+      },
+      "research_policy": "NEVER_AN_ORDER_RECOMMENDATION",
+      "redk_historical_ablation": {
+        "version": "redk_ablation_v1",
+        "arms": [
+          {
+            "arm": "none",
+            "n": 16,
+            "holdout_mean_r_10bps": 0.07441,
+            "holdout_lower95_10bps": -0.7299,
+            "holdout_mean_r_30bps": -0.28734,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "rsi_bias",
+            "n": 2,
+            "holdout_mean_r_10bps": 1.12087,
+            "holdout_lower95_10bps": -0.5649,
+            "holdout_mean_r_30bps": 1.02598,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "stoch_flip_recent",
+            "n": 1,
+            "holdout_mean_r_10bps": -1.09715,
+            "holdout_lower95_10bps": null,
+            "holdout_mean_r_30bps": -1.29146,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "cci_impulse",
+            "n": 2,
+            "holdout_mean_r_10bps": -0.41819,
+            "holdout_lower95_10bps": -1.74896,
+            "holdout_mean_r_30bps": -0.57803,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "macd_expansion",
+            "n": 2,
+            "holdout_mean_r_10bps": 0.33534,
+            "holdout_lower95_10bps": -2.47235,
+            "holdout_mean_r_30bps": 0.12058,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "rsi_macd_agree",
+            "n": 0,
+            "holdout_mean_r_10bps": null,
+            "holdout_lower95_10bps": null,
+            "holdout_mean_r_30bps": null,
+            "validation_gate": false,
+            "promote_to_real": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "SOLUSDT:6h:PIVOT_BREAK:LONG:3:3:1797508800000",
+      "symbol": "SOLUSDT",
+      "timeframe": "6h",
+      "observed_utc": "2026-12-17T22:48:27.820767Z",
+      "status": "EXPERIMENTAL_OBSERVATION_ONLY",
+      "can_trade": false,
+      "order_placed": false,
+      "family": "PIVOT_BREAK",
+      "side": "LONG",
+      "left": 3,
+      "right": 3,
+      "signal_closed_utc": "2026-12-17T17:59:59.999000+00:00",
+      "signal_open_ms": 1797508800000,
+      "indicative_entry": 58.35,
+      "stop": 54.62,
+      "target": 58.71,
+      "rh": {
+        "value": 58.3,
+        "pivot_i": 386,
+        "confirmed_i": 389
+      },
+      "rl": {
+        "value": 54.62,
+        "pivot_i": 388,
+        "confirmed_i": 391
+      },
+      "reasons": {
+        "entry": "Closed above a confirmed swing high. Planned entry: first price of NEXT candle; signal close is not a fill.",
+        "stop": "Stop at confirmed opposing swing low.",
+        "target": "Closest known external swing high above price."
+      },
+      "research_hypothesis": true,
+      "source_class": "INDEPENDENT_EXPERIMENT_NOT_EFLOUD_INSTRUCTOR_RULE",
+      "redk_indicator_version": "redk_indicator_amplifier_mpl20_v1_adapter",
+      "redk_ablation_filters": {
+        "none": true,
+        "rsi_bias": true,
+        "stoch_flip_recent": true,
+        "cci_impulse": true,
+        "macd_expansion": true,
+        "rsi_macd_agree": true
+      },
+      "redk_gate_source": "USER_UPLOADED_RED_K_AMPLIFIER_RESEARCH_NOT_TEACHER_RULE",
+      "historical_gate": "NO_EVIDENCE",
+      "historical_oos": {
+        "n": 20,
+        "mean_r": -0.14718,
+        "win_rate": 0.65,
+        "max_drawdown_r": 4.7469,
+        "lower_95_r": -0.36973
+      },
+      "stress_oos": {
+        "n": 20,
+        "mean_r": -0.22719,
+        "win_rate": 0.35,
+        "max_drawdown_r": 5.4341,
+        "lower_95_r": -0.44442
+      },
+      "research_policy": "NEVER_AN_ORDER_RECOMMENDATION",
+      "redk_historical_ablation": {
+        "version": "redk_ablation_v1",
+        "arms": [
+          {
+            "arm": "none",
+            "n": 20,
+            "holdout_mean_r_10bps": -0.14718,
+            "holdout_lower95_10bps": -0.36973,
+            "holdout_mean_r_30bps": -0.22719,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "rsi_bias",
+            "n": 16,
+            "holdout_mean_r_10bps": -0.00084,
+            "holdout_lower95_10bps": -0.18302,
+            "holdout_mean_r_30bps": -0.08443,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "stoch_flip_recent",
+            "n": 9,
+            "holdout_mean_r_10bps": -0.06956,
+            "holdout_lower95_10bps": -0.38786,
+            "holdout_mean_r_30bps": -0.15389,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "cci_impulse",
+            "n": 18,
+            "holdout_mean_r_10bps": -0.0478,
+            "holdout_lower95_10bps": -0.24575,
+            "holdout_mean_r_30bps": -0.12747,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "macd_expansion",
+            "n": 16,
+            "holdout_mean_r_10bps": -0.20619,
+            "holdout_lower95_10bps": -0.45111,
+            "holdout_mean_r_30bps": -0.28088,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "rsi_macd_agree",
+            "n": 13,
+            "holdout_mean_r_10bps": -0.02069,
+            "holdout_lower95_10bps": -0.19065,
+            "holdout_mean_r_30bps": -0.0976,
+            "validation_gate": false,
+            "promote_to_real": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "BTCUSDT:4h:SWING_SWEEP:SHORT:2:2:1797523200000",
+      "symbol": "BTCUSDT",
+      "timeframe": "4h",
+      "observed_utc": "2026-12-17T22:48:27.820767Z",
+      "status": "EXPERIMENTAL_OBSERVATION_ONLY",
+      "can_trade": false,
+      "order_placed": false,
+      "family": "SWING_SWEEP",
+      "side": "SHORT",
+      "left": 2,
+      "right": 2,
+      "signal_closed_utc": "2026-12-17T19:59:59.999000+00:00",
+      "signal_open_ms": 1797523200000,
+      "indicative_entry": 45890.08,
+      "stop": 46493.32,
+      "target": 42507.0,
+      "rh": {
+        "value": 46185.45,
+        "pivot_i": 386,
+        "confirmed_i": 388
+      },
+      "rl": {
+        "value": 42507.0,
+        "pivot_i": 393,
+        "confirmed_i": 395
+      },
+      "reasons": {
+        "entry": "Wick swept confirmed swing high, closed back below it. Planned entry: first price of NEXT candle; signal close is not a fill.",
+        "stop": "Stop at signal wick high; breaks reclaim idea.",
+        "target": "Previously confirmed opposite swing low."
+      },
+      "research_hypothesis": true,
+      "source_class": "INDEPENDENT_EXPERIMENT_NOT_EFLOUD_INSTRUCTOR_RULE",
+      "redk_indicator_version": "redk_indicator_amplifier_mpl20_v1_adapter",
+      "redk_ablation_filters": {
+        "none": true,
+        "rsi_bias": false,
+        "stoch_flip_recent": false,
+        "cci_impulse": false,
+        "macd_expansion": false,
+        "rsi_macd_agree": false
+      },
+      "redk_gate_source": "USER_UPLOADED_RED_K_AMPLIFIER_RESEARCH_NOT_TEACHER_RULE",
+      "historical_gate": "NO_EVIDENCE",
+      "historical_oos": {
+        "n": 27,
+        "mean_r": -0.62616,
+        "win_rate": 0.3333,
+        "max_drawdown_r": 21.737,
+        "lower_95_r": -1.31757
+      },
+      "stress_oos": {
+        "n": 27,
+        "mean_r": -1.70855,
+        "win_rate": 0.2963,
+        "max_drawdown_r": 49.8088,
+        "lower_95_r": -2.88254
+      },
+      "research_policy": "NEVER_AN_ORDER_RECOMMENDATION",
+      "redk_historical_ablation": {
+        "version": "redk_ablation_v1",
+        "arms": [
+          {
+            "arm": "none",
+            "n": 27,
+            "holdout_mean_r_10bps": -0.62616,
+            "holdout_lower95_10bps": -1.31757,
+            "holdout_mean_r_30bps": -1.70855,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "rsi_bias",
+            "n": 9,
+            "holdout_mean_r_10bps": -0.84393,
+            "holdout_lower95_10bps": -2.16572,
+            "holdout_mean_r_30bps": -2.32429,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "stoch_flip_recent",
+            "n": 2,
+            "holdout_mean_r_10bps": -1.77196,
+            "holdout_lower95_10bps": -2.88872,
+            "holdout_mean_r_30bps": -3.31587,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "cci_impulse",
+            "n": 3,
+            "holdout_mean_r_10bps": 0.41506,
+            "holdout_lower95_10bps": -1.15531,
+            "holdout_mean_r_30bps": -0.04981,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "macd_expansion",
+            "n": 2,
+            "holdout_mean_r_10bps": -0.17693,
+            "holdout_lower95_10bps": -2.00977,
+            "holdout_mean_r_30bps": -0.43334,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "rsi_macd_agree",
+            "n": 4,
+            "holdout_mean_r_10bps": 0.44037,
+            "holdout_lower95_10bps": -0.67116,
+            "holdout_mean_r_30bps": 0.05599,
+            "validation_gate": false,
+            "promote_to_real": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "BTCUSDT:4h:SWING_SWEEP:SHORT:3:3:1797523200000",
+      "symbol": "BTCUSDT",
+      "timeframe": "4h",
+      "observed_utc": "2026-12-17T22:48:27.820767Z",
+      "status": "EXPERIMENTAL_OBSERVATION_ONLY",
+      "can_trade": false,
+      "order_placed": false,
+      "family": "SWING_SWEEP",
+      "side": "SHORT",
+      "left": 3,
+      "right": 3,
+      "signal_closed_utc": "2026-12-17T19:59:59.999000+00:00",
+      "signal_open_ms": 1797523200000,
+      "indicative_entry": 45890.08,
+      "stop": 46493.32,
+      "target": 42507.0,
+      "rh": {
+        "value": 46185.45,
+        "pivot_i": 386,
+        "confirmed_i": 389
+      },
+      "rl": {
+        "value": 42507.0,
+        "pivot_i": 393,
+        "confirmed_i": 396
+      },
+      "reasons": {
+        "entry": "Wick swept confirmed swing high, closed back below it. Planned entry: first price of NEXT candle; signal close is not a fill.",
+        "stop": "Stop at signal wick high; breaks reclaim idea.",
+        "target": "Previously confirmed opposite swing low."
+      },
+      "research_hypothesis": true,
+      "source_class": "INDEPENDENT_EXPERIMENT_NOT_EFLOUD_INSTRUCTOR_RULE",
+      "redk_indicator_version": "redk_indicator_amplifier_mpl20_v1_adapter",
+      "redk_ablation_filters": {
+        "none": true,
+        "rsi_bias": false,
+        "stoch_flip_recent": false,
+        "cci_impulse": false,
+        "macd_expansion": false,
+        "rsi_macd_agree": false
+      },
+      "redk_gate_source": "USER_UPLOADED_RED_K_AMPLIFIER_RESEARCH_NOT_TEACHER_RULE",
+      "historical_gate": "NO_EVIDENCE",
+      "historical_oos": {
+        "n": 13,
+        "mean_r": -0.87175,
+        "win_rate": 0.2308,
+        "max_drawdown_r": 12.8975,
+        "lower_95_r": -1.59145
+      },
+      "stress_oos": {
+        "n": 13,
+        "mean_r": -1.71403,
+        "win_rate": 0.2308,
+        "max_drawdown_r": 22.7214,
+        "lower_95_r": -2.79123
+      },
+      "research_policy": "NEVER_AN_ORDER_RECOMMENDATION",
+      "redk_historical_ablation": {
+        "version": "redk_ablation_v1",
+        "arms": [
+          {
+            "arm": "none",
+            "n": 13,
+            "holdout_mean_r_10bps": -0.87175,
+            "holdout_lower95_10bps": -1.59145,
+            "holdout_mean_r_30bps": -1.71403,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "rsi_bias",
+            "n": 3,
+            "holdout_mean_r_10bps": -0.59231,
+            "holdout_lower95_10bps": -1.67945,
+            "holdout_mean_r_30bps": -0.83543,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "stoch_flip_recent",
+            "n": 2,
+            "holdout_mean_r_10bps": -1.77196,
+            "holdout_lower95_10bps": -2.88872,
+            "holdout_mean_r_30bps": -3.31587,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "cci_impulse",
+            "n": 1,
+            "holdout_mean_r_10bps": -1.11205,
+            "holdout_lower95_10bps": null,
+            "holdout_mean_r_30bps": -1.33616,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "macd_expansion",
+            "n": 1,
+            "holdout_mean_r_10bps": -1.11205,
+            "holdout_lower95_10bps": null,
+            "holdout_mean_r_30bps": -1.33616,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "rsi_macd_agree",
+            "n": 2,
+            "holdout_mean_r_10bps": -0.29788,
+            "holdout_lower95_10bps": -1.89367,
+            "holdout_mean_r_30bps": -0.48139,
+            "validation_gate": false,
+            "promote_to_real": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "SOLUSDT:4h:SWING_SWEEP:SHORT:4:4:1797523200000",
+      "symbol": "SOLUSDT",
+      "timeframe": "4h",
+      "observed_utc": "2026-12-17T22:48:27.820767Z",
+      "status": "EXPERIMENTAL_OBSERVATION_ONLY",
+      "can_trade": false,
+      "order_placed": false,
+      "family": "SWING_SWEEP",
+      "side": "SHORT",
+      "left": 4,
+      "right": 4,
+      "signal_closed_utc": "2026-12-17T19:59:59.999000+00:00",
+      "signal_open_ms": 1797523200000,
+      "indicative_entry": 57.72,
+      "stop": 58.65,
+      "target": 52.97,
+      "rh": {
+        "value": 58.3,
+        "pivot_i": 378,
+        "confirmed_i": 382
+      },
+      "rl": {
+        "value": 52.97,
+        "pivot_i": 393,
+        "confirmed_i": 397
+      },
+      "reasons": {
+        "entry": "Wick swept confirmed swing high, closed back below it. Planned entry: first price of NEXT candle; signal close is not a fill.",
+        "stop": "Stop at signal wick high; breaks reclaim idea.",
+        "target": "Previously confirmed opposite swing low."
+      },
+      "research_hypothesis": true,
+      "source_class": "INDEPENDENT_EXPERIMENT_NOT_EFLOUD_INSTRUCTOR_RULE",
+      "redk_indicator_version": "redk_indicator_amplifier_mpl20_v1_adapter",
+      "redk_ablation_filters": {
+        "none": true,
+        "rsi_bias": false,
+        "stoch_flip_recent": false,
+        "cci_impulse": false,
+        "macd_expansion": false,
+        "rsi_macd_agree": false
+      },
+      "redk_gate_source": "USER_UPLOADED_RED_K_AMPLIFIER_RESEARCH_NOT_TEACHER_RULE",
+      "historical_gate": "NO_EVIDENCE",
+      "historical_oos": {
+        "n": 13,
+        "mean_r": 0.46471,
+        "win_rate": 0.3846,
+        "max_drawdown_r": 5.2607,
+        "lower_95_r": -1.21252
+      },
+      "stress_oos": {
+        "n": 13,
+        "mean_r": -0.04516,
+        "win_rate": 0.3846,
+        "max_drawdown_r": 9.7952,
+        "lower_95_r": -1.79203
+      },
+      "research_policy": "NEVER_AN_ORDER_RECOMMENDATION",
+      "redk_historical_ablation": {
+        "version": "redk_ablation_v1",
+        "arms": [
+          {
+            "arm": "none",
+            "n": 13,
+            "holdout_mean_r_10bps": 0.46471,
+            "holdout_lower95_10bps": -1.21252,
+            "holdout_mean_r_30bps": -0.04516,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "rsi_bias",
+            "n": 3,
+            "holdout_mean_r_10bps": -0.62248,
+            "holdout_lower95_10bps": -1.92048,
+            "holdout_mean_r_30bps": -1.02616,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "stoch_flip_recent",
+            "n": 0,
+            "holdout_mean_r_10bps": null,
+            "holdout_lower95_10bps": null,
+            "holdout_mean_r_30bps": null,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "cci_impulse",
+            "n": 2,
+            "holdout_mean_r_10bps": -1.09845,
+            "holdout_lower95_10bps": -1.15579,
+            "holdout_mean_r_30bps": -1.29534,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "macd_expansion",
+            "n": 0,
+            "holdout_mean_r_10bps": null,
+            "holdout_lower95_10bps": null,
+            "holdout_mean_r_30bps": null,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "rsi_macd_agree",
+            "n": 1,
+            "holdout_mean_r_10bps": 0.69045,
+            "holdout_lower95_10bps": null,
+            "holdout_mean_r_30bps": 0.59517,
+            "validation_gate": false,
+            "promote_to_real": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "DODOUSDT:5m:SWING_SWEEP:LONG:2:2:1797547200000",
+      "symbol": "DODOUSDT",
+      "timeframe": "5m",
+      "observed_utc": "2026-12-17T22:48:27.820767Z",
+      "status": "EXPERIMENTAL_OBSERVATION_ONLY",
+      "can_trade": false,
+      "order_placed": false,
+      "family": "SWING_SWEEP",
+      "side": "LONG",
+      "left": 2,
+      "right": 2,
+      "signal_closed_utc": "2026-12-17T22:44:59.999000+00:00",
+      "signal_open_ms": 1797547200000,
+      "indicative_entry": 0.04201,
+      "stop": 0.0419,
+      "target": 0.04206,
+      "rh": {
+        "value": 0.04206,
+        "pivot_i": 394,
+        "confirmed_i": 396
+      },
+      "rl": {
+        "value": 0.04192,
+        "pivot_i": 389,
+        "confirmed_i": 391
+      },
+      "reasons": {
+        "entry": "Wick swept confirmed swing low, closed back above it. Planned entry: first price of NEXT candle; signal close is not a fill.",
+        "stop": "Stop at signal wick low; breaks reclaim idea.",
+        "target": "Previously confirmed opposite swing high."
+      },
+      "research_hypothesis": true,
+      "source_class": "INDEPENDENT_EXPERIMENT_NOT_EFLOUD_INSTRUCTOR_RULE",
+      "redk_indicator_version": "redk_indicator_amplifier_mpl20_v1_adapter",
+      "redk_ablation_filters": {
+        "none": true,
+        "rsi_bias": false,
+        "stoch_flip_recent": false,
+        "cci_impulse": false,
+        "macd_expansion": false,
+        "rsi_macd_agree": false
+      },
+      "redk_gate_source": "USER_UPLOADED_RED_K_AMPLIFIER_RESEARCH_NOT_TEACHER_RULE",
+      "historical_gate": "NO_EVIDENCE",
+      "historical_oos": {
+        "n": 26,
+        "mean_r": -0.74358,
+        "win_rate": 0.3846,
+        "max_drawdown_r": 21.9016,
+        "lower_95_r": -1.81553
+      },
+      "stress_oos": {
+        "n": 26,
+        "mean_r": -2.73855,
+        "win_rate": 0.2308,
+        "max_drawdown_r": 71.2024,
+        "lower_95_r": -4.8371
+      },
+      "research_policy": "NEVER_AN_ORDER_RECOMMENDATION",
+      "redk_historical_ablation": {
+        "version": "redk_ablation_v1",
+        "arms": [
+          {
+            "arm": "none",
+            "n": 26,
+            "holdout_mean_r_10bps": -0.74358,
+            "holdout_lower95_10bps": -1.81553,
+            "holdout_mean_r_30bps": -2.73855,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "rsi_bias",
+            "n": 8,
+            "holdout_mean_r_10bps": -0.65726,
+            "holdout_lower95_10bps": -1.72589,
+            "holdout_mean_r_30bps": -1.96275,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "stoch_flip_recent",
+            "n": 1,
+            "holdout_mean_r_10bps": 0.34097,
+            "holdout_lower95_10bps": null,
+            "holdout_mean_r_30bps": -0.11994,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "cci_impulse",
+            "n": 2,
+            "holdout_mean_r_10bps": 0.23585,
+            "holdout_lower95_10bps": 0.02982,
+            "holdout_mean_r_30bps": -0.46387,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "macd_expansion",
+            "n": 2,
+            "holdout_mean_r_10bps": 0.26833,
+            "holdout_lower95_10bps": 0.12594,
+            "holdout_mean_r_30bps": -0.24645,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "rsi_macd_agree",
+            "n": 3,
+            "holdout_mean_r_10bps": -0.83445,
+            "holdout_lower95_10bps": -2.99745,
+            "holdout_mean_r_30bps": -2.53763,
+            "validation_gate": false,
+            "promote_to_real": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "DODOUSDT:5m:SWING_SWEEP:LONG:3:3:1797547200000",
+      "symbol": "DODOUSDT",
+      "timeframe": "5m",
+      "observed_utc": "2026-12-17T22:48:27.820767Z",
+      "status": "EXPERIMENTAL_OBSERVATION_ONLY",
+      "can_trade": false,
+      "order_placed": false,
+      "family": "SWING_SWEEP",
+      "side": "LONG",
+      "left": 3,
+      "right": 3,
+      "signal_closed_utc": "2026-12-17T22:44:59.999000+00:00",
+      "signal_open_ms": 1797547200000,
+      "indicative_entry": 0.04201,
+      "stop": 0.0419,
+      "target": 0.04206,
+      "rh": {
+        "value": 0.04206,
+        "pivot_i": 394,
+        "confirmed_i": 397
+      },
+      "rl": {
+        "value": 0.04192,
+        "pivot_i": 389,
+        "confirmed_i": 392
+      },
+      "reasons": {
+        "entry": "Wick swept confirmed swing low, closed back above it. Planned entry: first price of NEXT candle; signal close is not a fill.",
+        "stop": "Stop at signal wick low; breaks reclaim idea.",
+        "target": "Previously confirmed opposite swing high."
+      },
+      "research_hypothesis": true,
+      "source_class": "INDEPENDENT_EXPERIMENT_NOT_EFLOUD_INSTRUCTOR_RULE",
+      "redk_indicator_version": "redk_indicator_amplifier_mpl20_v1_adapter",
+      "redk_ablation_filters": {
+        "none": true,
+        "rsi_bias": false,
+        "stoch_flip_recent": false,
+        "cci_impulse": false,
+        "macd_expansion": false,
+        "rsi_macd_agree": false
+      },
+      "redk_gate_source": "USER_UPLOADED_RED_K_AMPLIFIER_RESEARCH_NOT_TEACHER_RULE",
+      "historical_gate": "NO_EVIDENCE",
+      "historical_oos": {
+        "n": 23,
+        "mean_r": -0.96214,
+        "win_rate": 0.2609,
+        "max_drawdown_r": 28.5612,
+        "lower_95_r": -2.07979
+      },
+      "stress_oos": {
+        "n": 23,
+        "mean_r": -2.8888,
+        "win_rate": 0.1304,
+        "max_drawdown_r": 67.2452,
+        "lower_95_r": -5.10593
+      },
+      "research_policy": "NEVER_AN_ORDER_RECOMMENDATION",
+      "redk_historical_ablation": {
+        "version": "redk_ablation_v1",
+        "arms": [
+          {
+            "arm": "none",
+            "n": 23,
+            "holdout_mean_r_10bps": -0.96214,
+            "holdout_lower95_10bps": -2.07979,
+            "holdout_mean_r_30bps": -2.8888,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "rsi_bias",
+            "n": 6,
+            "holdout_mean_r_10bps": -1.95928,
+            "holdout_lower95_10bps": -4.92513,
+            "holdout_mean_r_30bps": -5.51535,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "stoch_flip_recent",
+            "n": 0,
+            "holdout_mean_r_10bps": null,
+            "holdout_lower95_10bps": null,
+            "holdout_mean_r_30bps": null,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "cci_impulse",
+            "n": 1,
+            "holdout_mean_r_10bps": 0.13073,
+            "holdout_lower95_10bps": null,
+            "holdout_mean_r_30bps": -0.8078,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "macd_expansion",
+            "n": 0,
+            "holdout_mean_r_10bps": null,
+            "holdout_lower95_10bps": null,
+            "holdout_mean_r_30bps": null,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "rsi_macd_agree",
+            "n": 0,
+            "holdout_mean_r_10bps": null,
+            "holdout_lower95_10bps": null,
+            "holdout_mean_r_30bps": null,
+            "validation_gate": false,
+            "promote_to_real": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "DODOUSDT:5m:SWING_SWEEP:LONG:4:4:1797547200000",
+      "symbol": "DODOUSDT",
+      "timeframe": "5m",
+      "observed_utc": "2026-12-17T22:48:27.820767Z",
+      "status": "EXPERIMENTAL_OBSERVATION_ONLY",
+      "can_trade": false,
+      "order_placed": false,
+      "family": "SWING_SWEEP",
+      "side": "LONG",
+      "left": 4,
+      "right": 4,
+      "signal_closed_utc": "2026-12-17T22:44:59.999000+00:00",
+      "signal_open_ms": 1797547200000,
+      "indicative_entry": 0.04201,
+      "stop": 0.0419,
+      "target": 0.04206,
+      "rh": {
+        "value": 0.04206,
+        "pivot_i": 394,
+        "confirmed_i": 398
+      },
+      "rl": {
+        "value": 0.04192,
+        "pivot_i": 389,
+        "confirmed_i": 393
+      },
+      "reasons": {
+        "entry": "Wick swept confirmed swing low, closed back above it. Planned entry: first price of NEXT candle; signal close is not a fill.",
+        "stop": "Stop at signal wick low; breaks reclaim idea.",
+        "target": "Previously confirmed opposite swing high."
+      },
+      "research_hypothesis": true,
+      "source_class": "INDEPENDENT_EXPERIMENT_NOT_EFLOUD_INSTRUCTOR_RULE",
+      "redk_indicator_version": "redk_indicator_amplifier_mpl20_v1_adapter",
+      "redk_ablation_filters": {
+        "none": true,
+        "rsi_bias": false,
+        "stoch_flip_recent": false,
+        "cci_impulse": false,
+        "macd_expansion": false,
+        "rsi_macd_agree": false
+      },
+      "redk_gate_source": "USER_UPLOADED_RED_K_AMPLIFIER_RESEARCH_NOT_TEACHER_RULE",
+      "historical_gate": "NO_EVIDENCE",
+      "historical_oos": {
+        "n": 19,
+        "mean_r": -0.71998,
+        "win_rate": 0.2632,
+        "max_drawdown_r": 16.9233,
+        "lower_95_r": -1.67504
+      },
+      "stress_oos": {
+        "n": 19,
+        "mean_r": -2.00166,
+        "win_rate": 0.1053,
+        "max_drawdown_r": 38.8345,
+        "lower_95_r": -3.17344
+      },
+      "research_policy": "NEVER_AN_ORDER_RECOMMENDATION",
+      "redk_historical_ablation": {
+        "version": "redk_ablation_v1",
+        "arms": [
+          {
+            "arm": "none",
+            "n": 19,
+            "holdout_mean_r_10bps": -0.71998,
+            "holdout_lower95_10bps": -1.67504,
+            "holdout_mean_r_30bps": -2.00166,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "rsi_bias",
+            "n": 7,
+            "holdout_mean_r_10bps": -0.77368,
+            "holdout_lower95_10bps": -1.77588,
+            "holdout_mean_r_30bps": -1.8008,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "stoch_flip_recent",
+            "n": 1,
+            "holdout_mean_r_10bps": -1.32446,
+            "holdout_lower95_10bps": null,
+            "holdout_mean_r_30bps": -1.97338,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "cci_impulse",
+            "n": 1,
+            "holdout_mean_r_10bps": 0.39713,
+            "holdout_lower95_10bps": null,
+            "holdout_mean_r_30bps": -0.54193,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "macd_expansion",
+            "n": 0,
+            "holdout_mean_r_10bps": null,
+            "holdout_lower95_10bps": null,
+            "holdout_mean_r_30bps": null,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "rsi_macd_agree",
+            "n": 0,
+            "holdout_mean_r_10bps": null,
+            "holdout_lower95_10bps": null,
+            "holdout_mean_r_30bps": null,
+            "validation_gate": false,
+            "promote_to_real": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "DODOUSDT:15m:SWING_SWEEP:LONG:2:2:1797546600000",
+      "symbol": "DODOUSDT",
+      "timeframe": "15m",
+      "observed_utc": "2026-12-17T22:48:27.820767Z",
+      "status": "EXPERIMENTAL_OBSERVATION_ONLY",
+      "can_trade": false,
+      "order_placed": false,
+      "family": "SWING_SWEEP",
+      "side": "LONG",
+      "left": 2,
+      "right": 2,
+      "signal_closed_utc": "2026-12-17T22:44:59.999000+00:00",
+      "signal_open_ms": 1797546600000,
+      "indicative_entry": 0.04201,
+      "stop": 0.0419,
+      "target": 0.04235,
+      "rh": {
+        "value": 0.04235,
+        "pivot_i": 394,
+        "confirmed_i": 396
+      },
+      "rl": {
+        "value": 0.04192,
+        "pivot_i": 396,
+        "confirmed_i": 398
+      },
+      "reasons": {
+        "entry": "Wick swept confirmed swing low, closed back above it. Planned entry: first price of NEXT candle; signal close is not a fill.",
+        "stop": "Stop at signal wick low; breaks reclaim idea.",
+        "target": "Previously confirmed opposite swing high."
+      },
+      "research_hypothesis": true,
+      "source_class": "INDEPENDENT_EXPERIMENT_NOT_EFLOUD_INSTRUCTOR_RULE",
+      "redk_indicator_version": "redk_indicator_amplifier_mpl20_v1_adapter",
+      "redk_ablation_filters": {
+        "none": true,
+        "rsi_bias": true,
+        "stoch_flip_recent": false,
+        "cci_impulse": false,
+        "macd_expansion": false,
+        "rsi_macd_agree": false
+      },
+      "redk_gate_source": "USER_UPLOADED_RED_K_AMPLIFIER_RESEARCH_NOT_TEACHER_RULE",
+      "historical_gate": "NO_EVIDENCE",
+      "historical_oos": {
+        "n": 21,
+        "mean_r": 0.24256,
+        "win_rate": 0.4762,
+        "max_drawdown_r": 8.3115,
+        "lower_95_r": -0.77156
+      },
+      "stress_oos": {
+        "n": 21,
+        "mean_r": -0.9231,
+        "win_rate": 0.2857,
+        "max_drawdown_r": 22.2026,
+        "lower_95_r": -1.80993
+      },
+      "research_policy": "NEVER_AN_ORDER_RECOMMENDATION",
+      "redk_historical_ablation": {
+        "version": "redk_ablation_v1",
+        "arms": [
+          {
+            "arm": "none",
+            "n": 21,
+            "holdout_mean_r_10bps": 0.24256,
+            "holdout_lower95_10bps": -0.77156,
+            "holdout_mean_r_30bps": -0.9231,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "rsi_bias",
+            "n": 7,
+            "holdout_mean_r_10bps": 0.77266,
+            "holdout_lower95_10bps": -0.77629,
+            "holdout_mean_r_30bps": -0.15592,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "stoch_flip_recent",
+            "n": 0,
+            "holdout_mean_r_10bps": null,
+            "holdout_lower95_10bps": null,
+            "holdout_mean_r_30bps": null,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "cci_impulse",
+            "n": 4,
+            "holdout_mean_r_10bps": -0.17822,
+            "holdout_lower95_10bps": -1.55694,
+            "holdout_mean_r_30bps": -0.77139,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "macd_expansion",
+            "n": 1,
+            "holdout_mean_r_10bps": 1.64324,
+            "holdout_lower95_10bps": null,
+            "holdout_mean_r_30bps": 0.81206,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "rsi_macd_agree",
+            "n": 1,
+            "holdout_mean_r_10bps": 1.64324,
+            "holdout_lower95_10bps": null,
+            "holdout_mean_r_30bps": 0.81206,
+            "validation_gate": false,
+            "promote_to_real": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "DODOUSDT:15m:SWING_SWEEP:LONG:3:3:1797546600000",
+      "symbol": "DODOUSDT",
+      "timeframe": "15m",
+      "observed_utc": "2026-12-17T22:48:27.820767Z",
+      "status": "EXPERIMENTAL_OBSERVATION_ONLY",
+      "can_trade": false,
+      "order_placed": false,
+      "family": "SWING_SWEEP",
+      "side": "LONG",
+      "left": 3,
+      "right": 3,
+      "signal_closed_utc": "2026-12-17T22:44:59.999000+00:00",
+      "signal_open_ms": 1797546600000,
+      "indicative_entry": 0.04201,
+      "stop": 0.0419,
+      "target": 0.04235,
+      "rh": {
+        "value": 0.04235,
+        "pivot_i": 394,
+        "confirmed_i": 397
+      },
+      "rl": {
+        "value": 0.04192,
+        "pivot_i": 388,
+        "confirmed_i": 391
+      },
+      "reasons": {
+        "entry": "Wick swept confirmed swing low, closed back above it. Planned entry: first price of NEXT candle; signal close is not a fill.",
+        "stop": "Stop at signal wick low; breaks reclaim idea.",
+        "target": "Previously confirmed opposite swing high."
+      },
+      "research_hypothesis": true,
+      "source_class": "INDEPENDENT_EXPERIMENT_NOT_EFLOUD_INSTRUCTOR_RULE",
+      "redk_indicator_version": "redk_indicator_amplifier_mpl20_v1_adapter",
+      "redk_ablation_filters": {
+        "none": true,
+        "rsi_bias": true,
+        "stoch_flip_recent": false,
+        "cci_impulse": false,
+        "macd_expansion": false,
+        "rsi_macd_agree": false
+      },
+      "redk_gate_source": "USER_UPLOADED_RED_K_AMPLIFIER_RESEARCH_NOT_TEACHER_RULE",
+      "historical_gate": "NO_EVIDENCE",
+      "historical_oos": {
+        "n": 21,
+        "mean_r": -0.50649,
+        "win_rate": 0.3333,
+        "max_drawdown_r": 16.5773,
+        "lower_95_r": -1.49251
+      },
+      "stress_oos": {
+        "n": 21,
+        "mean_r": -1.95396,
+        "win_rate": 0.1905,
+        "max_drawdown_r": 44.7963,
+        "lower_95_r": -3.20788
+      },
+      "research_policy": "NEVER_AN_ORDER_RECOMMENDATION",
+      "redk_historical_ablation": {
+        "version": "redk_ablation_v1",
+        "arms": [
+          {
+            "arm": "none",
+            "n": 21,
+            "holdout_mean_r_10bps": -0.50649,
+            "holdout_lower95_10bps": -1.49251,
+            "holdout_mean_r_30bps": -1.95396,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "rsi_bias",
+            "n": 7,
+            "holdout_mean_r_10bps": 0.56627,
+            "holdout_lower95_10bps": -1.33629,
+            "holdout_mean_r_30bps": -0.42324,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "stoch_flip_recent",
+            "n": 0,
+            "holdout_mean_r_10bps": null,
+            "holdout_lower95_10bps": null,
+            "holdout_mean_r_30bps": null,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "cci_impulse",
+            "n": 3,
+            "holdout_mean_r_10bps": -0.80969,
+            "holdout_lower95_10bps": -1.99871,
+            "holdout_mean_r_30bps": -1.48597,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "macd_expansion",
+            "n": 1,
+            "holdout_mean_r_10bps": -1.57317,
+            "holdout_lower95_10bps": null,
+            "holdout_mean_r_30bps": -2.7195,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "rsi_macd_agree",
+            "n": 0,
+            "holdout_mean_r_10bps": null,
+            "holdout_lower95_10bps": null,
+            "holdout_mean_r_30bps": null,
+            "validation_gate": false,
+            "promote_to_real": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "DODOUSDT:15m:SWING_SWEEP:LONG:4:4:1797546600000",
+      "symbol": "DODOUSDT",
+      "timeframe": "15m",
+      "observed_utc": "2026-12-17T22:48:27.820767Z",
+      "status": "EXPERIMENTAL_OBSERVATION_ONLY",
+      "can_trade": false,
+      "order_placed": false,
+      "family": "SWING_SWEEP",
+      "side": "LONG",
+      "left": 4,
+      "right": 4,
+      "signal_closed_utc": "2026-12-17T22:44:59.999000+00:00",
+      "signal_open_ms": 1797546600000,
+      "indicative_entry": 0.04201,
+      "stop": 0.0419,
+      "target": 0.04235,
+      "rh": {
+        "value": 0.04235,
+        "pivot_i": 394,
+        "confirmed_i": 398
+      },
+      "rl": {
+        "value": 0.04192,
+        "pivot_i": 388,
+        "confirmed_i": 392
+      },
+      "reasons": {
+        "entry": "Wick swept confirmed swing low, closed back above it. Planned entry: first price of NEXT candle; signal close is not a fill.",
+        "stop": "Stop at signal wick low; breaks reclaim idea.",
+        "target": "Previously confirmed opposite swing high."
+      },
+      "research_hypothesis": true,
+      "source_class": "INDEPENDENT_EXPERIMENT_NOT_EFLOUD_INSTRUCTOR_RULE",
+      "redk_indicator_version": "redk_indicator_amplifier_mpl20_v1_adapter",
+      "redk_ablation_filters": {
+        "none": true,
+        "rsi_bias": true,
+        "stoch_flip_recent": false,
+        "cci_impulse": false,
+        "macd_expansion": false,
+        "rsi_macd_agree": false
+      },
+      "redk_gate_source": "USER_UPLOADED_RED_K_AMPLIFIER_RESEARCH_NOT_TEACHER_RULE",
+      "historical_gate": "NO_EVIDENCE",
+      "historical_oos": {
+        "n": 22,
+        "mean_r": -0.48088,
+        "win_rate": 0.3636,
+        "max_drawdown_r": 17.3611,
+        "lower_95_r": -1.46627
+      },
+      "stress_oos": {
+        "n": 22,
+        "mean_r": -1.86875,
+        "win_rate": 0.2273,
+        "max_drawdown_r": 44.8756,
+        "lower_95_r": -3.14005
+      },
+      "research_policy": "NEVER_AN_ORDER_RECOMMENDATION",
+      "redk_historical_ablation": {
+        "version": "redk_ablation_v1",
+        "arms": [
+          {
+            "arm": "none",
+            "n": 22,
+            "holdout_mean_r_10bps": -0.48088,
+            "holdout_lower95_10bps": -1.46627,
+            "holdout_mean_r_30bps": -1.86875,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "rsi_bias",
+            "n": 8,
+            "holdout_mean_r_10bps": 0.11451,
+            "holdout_lower95_10bps": -1.57106,
+            "holdout_mean_r_30bps": -0.82892,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "stoch_flip_recent",
+            "n": 1,
+            "holdout_mean_r_10bps": 0.05009,
+            "holdout_lower95_10bps": null,
+            "holdout_mean_r_30bps": -0.577,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "cci_impulse",
+            "n": 4,
+            "holdout_mean_r_10bps": -0.59474,
+            "holdout_lower95_10bps": -1.53515,
+            "holdout_mean_r_30bps": -1.25872,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "macd_expansion",
+            "n": 2,
+            "holdout_mean_r_10bps": -0.76154,
+            "holdout_lower95_10bps": -2.35233,
+            "holdout_mean_r_30bps": -1.64825,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "rsi_macd_agree",
+            "n": 1,
+            "holdout_mean_r_10bps": 0.05009,
+            "holdout_lower95_10bps": null,
+            "holdout_mean_r_30bps": -0.577,
+            "validation_gate": false,
+            "promote_to_real": false
+          }
+        ]
+      }
+    },
+    {
+      "id": "DODOUSDT:4h:PIVOT_BREAK:LONG:2:2:1797523200000",
+      "symbol": "DODOUSDT",
+      "timeframe": "4h",
+      "observed_utc": "2026-12-17T22:48:27.820767Z",
+      "status": "EXPERIMENTAL_OBSERVATION_ONLY",
+      "can_trade": false,
+      "order_placed": false,
+      "family": "PIVOT_BREAK",
+      "side": "LONG",
+      "left": 2,
+      "right": 2,
+      "signal_closed_utc": "2026-12-17T19:59:59.999000+00:00",
+      "signal_open_ms": 1797523200000,
+      "indicative_entry": 0.04204,
+      "stop": 0.0378,
+      "target": 0.04261,
+      "rh": {
+        "value": 0.04148,
+        "pivot_i": 391,
+        "confirmed_i": 393
+      },
+      "rl": {
+        "value": 0.0378,
+        "pivot_i": 393,
+        "confirmed_i": 395
+      },
+      "reasons": {
+        "entry": "Closed above a confirmed swing high. Planned entry: first price of NEXT candle; signal close is not a fill.",
+        "stop": "Stop at confirmed opposing swing low.",
+        "target": "Closest known external swing high above price."
+      },
+      "research_hypothesis": true,
+      "source_class": "INDEPENDENT_EXPERIMENT_NOT_EFLOUD_INSTRUCTOR_RULE",
+      "redk_indicator_version": "redk_indicator_amplifier_mpl20_v1_adapter",
+      "redk_ablation_filters": {
+        "none": true,
+        "rsi_bias": true,
+        "stoch_flip_recent": false,
+        "cci_impulse": true,
+        "macd_expansion": true,
+        "rsi_macd_agree": true
+      },
+      "redk_gate_source": "USER_UPLOADED_RED_K_AMPLIFIER_RESEARCH_NOT_TEACHER_RULE",
+      "historical_gate": "NO_EVIDENCE",
+      "historical_oos": {
+        "n": 25,
+        "mean_r": -0.08248,
+        "win_rate": 0.56,
+        "max_drawdown_r": 4.7587,
+        "lower_95_r": -0.369
+      },
+      "stress_oos": {
+        "n": 25,
+        "mean_r": -0.17975,
+        "win_rate": 0.36,
+        "max_drawdown_r": 6.2471,
+        "lower_95_r": -0.46115
+      },
+      "research_policy": "NEVER_AN_ORDER_RECOMMENDATION",
+      "redk_historical_ablation": {
+        "version": "redk_ablation_v1",
+        "arms": [
+          {
+            "arm": "none",
+            "n": 25,
+            "holdout_mean_r_10bps": -0.08248,
+            "holdout_lower95_10bps": -0.369,
+            "holdout_mean_r_30bps": -0.17975,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "rsi_bias",
+            "n": 24,
+            "holdout_mean_r_10bps": -0.10066,
+            "holdout_lower95_10bps": -0.39706,
+            "holdout_mean_r_30bps": -0.19488,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "stoch_flip_recent",
+            "n": 11,
+            "holdout_mean_r_10bps": -0.52995,
+            "holdout_lower95_10bps": -0.87686,
+            "holdout_mean_r_30bps": -0.60124,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "cci_impulse",
+            "n": 24,
+            "holdout_mean_r_10bps": -0.086,
+            "holdout_lower95_10bps": -0.38462,
+            "holdout_mean_r_30bps": -0.18552,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "macd_expansion",
+            "n": 20,
+            "holdout_mean_r_10bps": -0.07007,
+            "holdout_lower95_10bps": -0.262,
+            "holdout_mean_r_30bps": -0.16951,
+            "validation_gate": false,
+            "promote_to_real": false
+          },
+          {
+            "arm": "rsi_macd_agree",
+            "n": 19,
+            "holdout_mean_r_10bps": -0.09238,
+            "holdout_lower95_10bps": -0.28937,
+            "holdout_mean_r_30bps": -0.18809,
+            "validation_gate": false,
+            "promote_to_real": false
+          }
+        ]
+      }
+    },
     {
       "id": "BTCUSDT:5m:PIVOT_BREAK:SHORT:2:2:1797531600000",
       "symbol": "BTCUSDT",
@@ -485,246 +2165,6 @@
       }
     },
     {
-      "id": "BTCUSDT:6h:PIVOT_BREAK:LONG:2:2:1797508800000",
-      "symbol": "BTCUSDT",
-      "timeframe": "6h",
-      "observed_utc": "2026-12-17T18:25:54.929016Z",
-      "status": "EXPERIMENTAL_OBSERVATION_ONLY",
-      "can_trade": false,
-      "order_placed": false,
-      "family": "PIVOT_BREAK",
-      "side": "LONG",
-      "left": 2,
-      "right": 2,
-      "signal_closed_utc": "2026-12-17T17:59:59.999000+00:00",
-      "signal_open_ms": 1797508800000,
-      "indicative_entry": 46287.8,
-      "stop": 42507.0,
-      "target": 48168.0,
-      "rh": {
-        "value": 46185.45,
-        "pivot_i": 391,
-        "confirmed_i": 393
-      },
-      "rl": {
-        "value": 42507.0,
-        "pivot_i": 396,
-        "confirmed_i": 398
-      },
-      "reasons": {
-        "entry": "Closed above a confirmed swing high. Planned entry: first price of NEXT candle; signal close is not a fill.",
-        "stop": "Stop at confirmed opposing swing low.",
-        "target": "Closest known external swing high above price."
-      },
-      "research_hypothesis": true,
-      "source_class": "INDEPENDENT_EXPERIMENT_NOT_EFLOUD_INSTRUCTOR_RULE",
-      "redk_indicator_version": "redk_indicator_amplifier_mpl20_v1_adapter",
-      "redk_ablation_filters": {
-        "none": true,
-        "rsi_bias": true,
-        "stoch_flip_recent": true,
-        "cci_impulse": true,
-        "macd_expansion": true,
-        "rsi_macd_agree": true
-      },
-      "redk_gate_source": "USER_UPLOADED_RED_K_AMPLIFIER_RESEARCH_NOT_TEACHER_RULE",
-      "historical_gate": "NO_EVIDENCE",
-      "historical_oos": {
-        "n": 28,
-        "mean_r": -0.15028,
-        "win_rate": 0.5714,
-        "max_drawdown_r": 4.8219,
-        "lower_95_r": -0.33931
-      },
-      "stress_oos": {
-        "n": 28,
-        "mean_r": -0.28964,
-        "win_rate": 0.2143,
-        "max_drawdown_r": 8.1935,
-        "lower_95_r": -0.48004
-      },
-      "research_policy": "NEVER_AN_ORDER_RECOMMENDATION",
-      "redk_historical_ablation": {
-        "version": "redk_ablation_v1",
-        "arms": [
-          {
-            "arm": "none",
-            "n": 28,
-            "holdout_mean_r_10bps": -0.15028,
-            "holdout_lower95_10bps": -0.33931,
-            "holdout_mean_r_30bps": -0.28964,
-            "validation_gate": false,
-            "promote_to_real": false
-          },
-          {
-            "arm": "rsi_bias",
-            "n": 22,
-            "holdout_mean_r_10bps": -0.26269,
-            "holdout_lower95_10bps": -0.47543,
-            "holdout_mean_r_30bps": -0.40497,
-            "validation_gate": false,
-            "promote_to_real": false
-          },
-          {
-            "arm": "stoch_flip_recent",
-            "n": 13,
-            "holdout_mean_r_10bps": -0.15049,
-            "holdout_lower95_10bps": -0.44059,
-            "holdout_mean_r_30bps": -0.26043,
-            "validation_gate": false,
-            "promote_to_real": false
-          },
-          {
-            "arm": "cci_impulse",
-            "n": 26,
-            "holdout_mean_r_10bps": -0.18556,
-            "holdout_lower95_10bps": -0.38178,
-            "holdout_mean_r_30bps": -0.32952,
-            "validation_gate": false,
-            "promote_to_real": false
-          },
-          {
-            "arm": "macd_expansion",
-            "n": 25,
-            "holdout_mean_r_10bps": -0.08761,
-            "holdout_lower95_10bps": -0.26832,
-            "holdout_mean_r_30bps": -0.22482,
-            "validation_gate": false,
-            "promote_to_real": false
-          },
-          {
-            "arm": "rsi_macd_agree",
-            "n": 19,
-            "holdout_mean_r_10bps": -0.19798,
-            "holdout_lower95_10bps": -0.40578,
-            "holdout_mean_r_30bps": -0.3379,
-            "validation_gate": false,
-            "promote_to_real": false
-          }
-        ]
-      }
-    },
-    {
-      "id": "BTCUSDT:6h:SWING_SWEEP:LONG:4:4:1797508800000",
-      "symbol": "BTCUSDT",
-      "timeframe": "6h",
-      "observed_utc": "2026-12-17T18:25:54.929016Z",
-      "status": "EXPERIMENTAL_OBSERVATION_ONLY",
-      "can_trade": false,
-      "order_placed": false,
-      "family": "SWING_SWEEP",
-      "side": "LONG",
-      "left": 4,
-      "right": 4,
-      "signal_closed_utc": "2026-12-17T17:59:59.999000+00:00",
-      "signal_open_ms": 1797508800000,
-      "indicative_entry": 46287.8,
-      "stop": 45064.89,
-      "target": 48745.12,
-      "rh": {
-        "value": 48745.12,
-        "pivot_i": 381,
-        "confirmed_i": 385
-      },
-      "rl": {
-        "value": 45649.23,
-        "pivot_i": 375,
-        "confirmed_i": 379
-      },
-      "reasons": {
-        "entry": "Wick swept confirmed swing low, closed back above it. Planned entry: first price of NEXT candle; signal close is not a fill.",
-        "stop": "Stop at signal wick low; breaks reclaim idea.",
-        "target": "Previously confirmed opposite swing high."
-      },
-      "research_hypothesis": true,
-      "source_class": "INDEPENDENT_EXPERIMENT_NOT_EFLOUD_INSTRUCTOR_RULE",
-      "redk_indicator_version": "redk_indicator_amplifier_mpl20_v1_adapter",
-      "redk_ablation_filters": {
-        "none": true,
-        "rsi_bias": true,
-        "stoch_flip_recent": true,
-        "cci_impulse": true,
-        "macd_expansion": true,
-        "rsi_macd_agree": true
-      },
-      "redk_gate_source": "USER_UPLOADED_RED_K_AMPLIFIER_RESEARCH_NOT_TEACHER_RULE",
-      "historical_gate": "NO_EVIDENCE",
-      "historical_oos": {
-        "n": 32,
-        "mean_r": -0.85321,
-        "win_rate": 0.125,
-        "max_drawdown_r": 27.4649,
-        "lower_95_r": -1.30603
-      },
-      "stress_oos": {
-        "n": 32,
-        "mean_r": -1.4111,
-        "win_rate": 0.125,
-        "max_drawdown_r": 45.1552,
-        "lower_95_r": -1.91978
-      },
-      "research_policy": "NEVER_AN_ORDER_RECOMMENDATION",
-      "redk_historical_ablation": {
-        "version": "redk_ablation_v1",
-        "arms": [
-          {
-            "arm": "none",
-            "n": 32,
-            "holdout_mean_r_10bps": -0.85321,
-            "holdout_lower95_10bps": -1.30603,
-            "holdout_mean_r_30bps": -1.4111,
-            "validation_gate": false,
-            "promote_to_real": false
-          },
-          {
-            "arm": "rsi_bias",
-            "n": 3,
-            "holdout_mean_r_10bps": -0.29707,
-            "holdout_lower95_10bps": -2.08276,
-            "holdout_mean_r_30bps": -0.6982,
-            "validation_gate": false,
-            "promote_to_real": false
-          },
-          {
-            "arm": "stoch_flip_recent",
-            "n": 3,
-            "holdout_mean_r_10bps": -0.70384,
-            "holdout_lower95_10bps": -1.87318,
-            "holdout_mean_r_30bps": -1.15263,
-            "validation_gate": false,
-            "promote_to_real": false
-          },
-          {
-            "arm": "cci_impulse",
-            "n": 2,
-            "holdout_mean_r_10bps": -0.30155,
-            "holdout_lower95_10bps": -1.84086,
-            "holdout_mean_r_30bps": -0.46632,
-            "validation_gate": false,
-            "promote_to_real": false
-          },
-          {
-            "arm": "macd_expansion",
-            "n": 5,
-            "holdout_mean_r_10bps": -0.77934,
-            "holdout_lower95_10bps": -1.39861,
-            "holdout_mean_r_30bps": -0.96268,
-            "validation_gate": false,
-            "promote_to_real": false
-          },
-          {
-            "arm": "rsi_macd_agree",
-            "n": 0,
-            "holdout_mean_r_10bps": null,
-            "holdout_lower95_10bps": null,
-            "holdout_mean_r_30bps": null,
-            "validation_gate": false,
-            "promote_to_real": false
-          }
-        ]
-      }
-    },
-    {
       "id": "ETHUSDT:5m:PIVOT_BREAK:SHORT:2:2:1797531600000",
       "symbol": "ETHUSDT",
       "timeframe": "5m",
@@ -1085,126 +2525,6 @@
       }
     },
     {
-      "id": "ETHUSDT:6h:SWING_SWEEP:SHORT:4:4:1797508800000",
-      "symbol": "ETHUSDT",
-      "timeframe": "6h",
-      "observed_utc": "2026-12-17T18:25:54.929016Z",
-      "status": "EXPERIMENTAL_OBSERVATION_ONLY",
-      "can_trade": false,
-      "order_placed": false,
-      "family": "SWING_SWEEP",
-      "side": "SHORT",
-      "left": 4,
-      "right": 4,
-      "signal_closed_utc": "2026-12-17T17:59:59.999000+00:00",
-      "signal_open_ms": 1797508800000,
-      "indicative_entry": 1492.61,
-      "stop": 1508.54,
-      "target": 1351.2,
-      "rh": {
-        "value": 1497.8,
-        "pivot_i": 381,
-        "confirmed_i": 385
-      },
-      "rl": {
-        "value": 1351.2,
-        "pivot_i": 390,
-        "confirmed_i": 394
-      },
-      "reasons": {
-        "entry": "Wick swept confirmed swing high, closed back below it. Planned entry: first price of NEXT candle; signal close is not a fill.",
-        "stop": "Stop at signal wick high; breaks reclaim idea.",
-        "target": "Previously confirmed opposite swing low."
-      },
-      "research_hypothesis": true,
-      "source_class": "INDEPENDENT_EXPERIMENT_NOT_EFLOUD_INSTRUCTOR_RULE",
-      "redk_indicator_version": "redk_indicator_amplifier_mpl20_v1_adapter",
-      "redk_ablation_filters": {
-        "none": true,
-        "rsi_bias": false,
-        "stoch_flip_recent": false,
-        "cci_impulse": false,
-        "macd_expansion": false,
-        "rsi_macd_agree": false
-      },
-      "redk_gate_source": "USER_UPLOADED_RED_K_AMPLIFIER_RESEARCH_NOT_TEACHER_RULE",
-      "historical_gate": "NO_EVIDENCE",
-      "historical_oos": {
-        "n": 16,
-        "mean_r": 0.07441,
-        "win_rate": 0.4375,
-        "max_drawdown_r": 6.452,
-        "lower_95_r": -0.7299
-      },
-      "stress_oos": {
-        "n": 16,
-        "mean_r": -0.28734,
-        "win_rate": 0.4375,
-        "max_drawdown_r": 11.5413,
-        "lower_95_r": -1.17201
-      },
-      "research_policy": "NEVER_AN_ORDER_RECOMMENDATION",
-      "redk_historical_ablation": {
-        "version": "redk_ablation_v1",
-        "arms": [
-          {
-            "arm": "none",
-            "n": 16,
-            "holdout_mean_r_10bps": 0.07441,
-            "holdout_lower95_10bps": -0.7299,
-            "holdout_mean_r_30bps": -0.28734,
-            "validation_gate": false,
-            "promote_to_real": false
-          },
-          {
-            "arm": "rsi_bias",
-            "n": 2,
-            "holdout_mean_r_10bps": 1.12087,
-            "holdout_lower95_10bps": -0.5649,
-            "holdout_mean_r_30bps": 1.02598,
-            "validation_gate": false,
-            "promote_to_real": false
-          },
-          {
-            "arm": "stoch_flip_recent",
-            "n": 1,
-            "holdout_mean_r_10bps": -1.09715,
-            "holdout_lower95_10bps": null,
-            "holdout_mean_r_30bps": -1.29146,
-            "validation_gate": false,
-            "promote_to_real": false
-          },
-          {
-            "arm": "cci_impulse",
-            "n": 2,
-            "holdout_mean_r_10bps": -0.41819,
-            "holdout_lower95_10bps": -1.74896,
-            "holdout_mean_r_30bps": -0.57803,
-            "validation_gate": false,
-            "promote_to_real": false
-          },
-          {
-            "arm": "macd_expansion",
-            "n": 2,
-            "holdout_mean_r_10bps": 0.33534,
-            "holdout_lower95_10bps": -2.47235,
-            "holdout_mean_r_30bps": 0.12058,
-            "validation_gate": false,
-            "promote_to_real": false
-          },
-          {
-            "arm": "rsi_macd_agree",
-            "n": 0,
-            "holdout_mean_r_10bps": null,
-            "holdout_lower95_10bps": null,
-            "holdout_mean_r_30bps": null,
-            "validation_gate": false,
-            "promote_to_real": false
-          }
-        ]
-      }
-    },
-    {
       "id": "SOLUSDT:5m:PIVOT_BREAK:SHORT:2:2:1797531600000",
       "symbol": "SOLUSDT",
       "timeframe": "5m",
@@ -1318,126 +2638,6 @@
             "holdout_mean_r_10bps": -0.18887,
             "holdout_lower95_10bps": -0.40773,
             "holdout_mean_r_30bps": -0.69795,
-            "validation_gate": false,
-            "promote_to_real": false
-          }
-        ]
-      }
-    },
-    {
-      "id": "SOLUSDT:6h:PIVOT_BREAK:LONG:3:3:1797508800000",
-      "symbol": "SOLUSDT",
-      "timeframe": "6h",
-      "observed_utc": "2026-12-17T18:25:54.929016Z",
-      "status": "EXPERIMENTAL_OBSERVATION_ONLY",
-      "can_trade": false,
-      "order_placed": false,
-      "family": "PIVOT_BREAK",
-      "side": "LONG",
-      "left": 3,
-      "right": 3,
-      "signal_closed_utc": "2026-12-17T17:59:59.999000+00:00",
-      "signal_open_ms": 1797508800000,
-      "indicative_entry": 58.35,
-      "stop": 54.62,
-      "target": 58.71,
-      "rh": {
-        "value": 58.3,
-        "pivot_i": 386,
-        "confirmed_i": 389
-      },
-      "rl": {
-        "value": 54.62,
-        "pivot_i": 388,
-        "confirmed_i": 391
-      },
-      "reasons": {
-        "entry": "Closed above a confirmed swing high. Planned entry: first price of NEXT candle; signal close is not a fill.",
-        "stop": "Stop at confirmed opposing swing low.",
-        "target": "Closest known external swing high above price."
-      },
-      "research_hypothesis": true,
-      "source_class": "INDEPENDENT_EXPERIMENT_NOT_EFLOUD_INSTRUCTOR_RULE",
-      "redk_indicator_version": "redk_indicator_amplifier_mpl20_v1_adapter",
-      "redk_ablation_filters": {
-        "none": true,
-        "rsi_bias": true,
-        "stoch_flip_recent": true,
-        "cci_impulse": true,
-        "macd_expansion": true,
-        "rsi_macd_agree": true
-      },
-      "redk_gate_source": "USER_UPLOADED_RED_K_AMPLIFIER_RESEARCH_NOT_TEACHER_RULE",
-      "historical_gate": "NO_EVIDENCE",
-      "historical_oos": {
-        "n": 20,
-        "mean_r": -0.14718,
-        "win_rate": 0.65,
-        "max_drawdown_r": 4.7469,
-        "lower_95_r": -0.36973
-      },
-      "stress_oos": {
-        "n": 20,
-        "mean_r": -0.22719,
-        "win_rate": 0.35,
-        "max_drawdown_r": 5.4341,
-        "lower_95_r": -0.44442
-      },
-      "research_policy": "NEVER_AN_ORDER_RECOMMENDATION",
-      "redk_historical_ablation": {
-        "version": "redk_ablation_v1",
-        "arms": [
-          {
-            "arm": "none",
-            "n": 20,
-            "holdout_mean_r_10bps": -0.14718,
-            "holdout_lower95_10bps": -0.36973,
-            "holdout_mean_r_30bps": -0.22719,
-            "validation_gate": false,
-            "promote_to_real": false
-          },
-          {
-            "arm": "rsi_bias",
-            "n": 16,
-            "holdout_mean_r_10bps": -0.00084,
-            "holdout_lower95_10bps": -0.18302,
-            "holdout_mean_r_30bps": -0.08443,
-            "validation_gate": false,
-            "promote_to_real": false
-          },
-          {
-            "arm": "stoch_flip_recent",
-            "n": 9,
-            "holdout_mean_r_10bps": -0.06956,
-            "holdout_lower95_10bps": -0.38786,
-            "holdout_mean_r_30bps": -0.15389,
-            "validation_gate": false,
-            "promote_to_real": false
-          },
-          {
-            "arm": "cci_impulse",
-            "n": 18,
-            "holdout_mean_r_10bps": -0.0478,
-            "holdout_lower95_10bps": -0.24575,
-            "holdout_mean_r_30bps": -0.12747,
-            "validation_gate": false,
-            "promote_to_real": false
-          },
-          {
-            "arm": "macd_expansion",
-            "n": 16,
-            "holdout_mean_r_10bps": -0.20619,
-            "holdout_lower95_10bps": -0.45111,
-            "holdout_mean_r_30bps": -0.28088,
-            "validation_gate": false,
-            "promote_to_real": false
-          },
-          {
-            "arm": "rsi_macd_agree",
-            "n": 13,
-            "holdout_mean_r_10bps": -0.02069,
-            "holdout_lower95_10bps": -0.19065,
-            "holdout_mean_r_30bps": -0.0976,
             "validation_gate": false,
             "promote_to_real": false
           }
@@ -8285,7 +9485,7 @@
       }
     }
   ],
-  "new_events": 16,
+  "new_events": 14,
   "errors": [],
   "real_orders": false,
   "notice": "Independent experimental event detection, not EFLOUD instructor signal, validated edge or actual trade."
